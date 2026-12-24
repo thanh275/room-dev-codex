@@ -1,0 +1,5 @@
+{
+  "purpose": "Offline example and context-policy test input. Review against your installed CLI and provider before connecting.",
+  "guide": "https://api-docs.deepseek.com/quick_start/agent_integrations/codex/",
+  "catalog_sha256": "e5a43eb55ca4a438b0e48e85745ff901323dd76d2b53ffd4473186630a66b33e"
+}

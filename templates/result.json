@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "task_id": "TASK-EXAMPLE-001",
+  "attempt": 1,
+  "status": "READY_FOR_REVIEW",
+  "summary": "Replace with a short factual result",
+  "changed_files": [],
+  "commit": null,
+  "question_id": null,
+  "question": null,
+  "options": [],
+  "recommendation": null,
+  "checkpoint": null,
+  "tests": [
+    {
+      "check_id": "CHECK-1",
+      "command_argv": [],
+      "exit_code": null,
+      "evidence_path": null,
+      "status": "NOT_RUN"
+    }
+  ],
+  "tools_used": [],
+  "remaining_issues": [],
+  "next_action": "BOSS reviews actual evidence before ACCEPTED"
+}

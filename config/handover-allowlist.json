@@ -1,0 +1,896 @@
+{
+  "schema_version": 1,
+  "allowlist": [
+    {
+      "path": ".gitignore",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "AGENTS.md",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "CHANGELOG.md",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "LICENSE",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "NOTICE",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "README.md",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "SECURITY.md",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "START_DEV.md",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "config/guest-worker-capabilities.json",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "config/guest-worker-policy.json",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "config/handover-allowlist.json",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "config/model-catalog/deepseek.json",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "config/model-catalog/deepseek.source.json",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "config/room.json",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "config/skills/background-computer-use/SKILL.md",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "config/templates/boss.toml",
+      "category": "source_templates",
+      "required": true
+    },
+    {
+      "path": "config/templates/worker-login.toml",
+      "category": "source_templates",
+      "required": true
+    },
+    {
+      "path": "config/templates/worker.toml",
+      "category": "source_templates",
+      "required": true
+    },
+    {
+      "path": "config/tmux-policy.json",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "config/tools.example.json",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "config/tools.json",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "config/worker-login.json",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "docs/HANDOVER.md",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "docs/QUICKSTART.md",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "docs/images/cli-help.png",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "docs/images/cli-status.png",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "launchers/OPEN_BOSS_CLI.command",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "launchers/OPEN_BOSS_VSCODE.command",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "launchers/OPEN_WORKER.command",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "launchers/PAIR_TELEGRAM.command",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "launchers/PHONG_DEV_SCHEDULER.command",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "launchers/SIGN_IN_FALLBACK_WORKER.command",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "launchers/START_TELEGRAM.command",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "launchers/STATUS_TELEGRAM.command",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "launchers/STOP_TELEGRAM.command",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "requirements-devroom.txt",
+      "category": "package_manifests",
+      "required": true
+    },
+    {
+      "path": "scripts/IOS_LANDSCAPE_PRODUCTS_PIN.json",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/IOS_PRODUCTS_PIN.json",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/deepseek_credential.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_admission.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_api_accounting.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_audit_evidence.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_binding.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_boss.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_boss_cli.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_build_profile.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_close_terminal.applescript",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_cua.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_cua_lab.swift",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_cua_probe.swift",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_cua_witness.swift",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_events.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_guest_dispatch.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_lab.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_lab_handoff.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_lease_authority.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_lifecycle.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_mobile_fixture.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_native_codex.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_native_execution.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_native_lab_preflight.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_native_presence.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_native_wake.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_pm_app_server.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_process_identity.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_progress.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_resource_snapshot.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_resources.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_scheduler.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_scheduler_control.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_scheduler_menu.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_session_plan.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_telegram.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_telegram_api.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_telegram_collections.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_telegram_menu.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_telegram_report.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_telegram_supervisor.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_terminal.applescript",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_terminal_background.applescript",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_tmux.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_tui.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_vm_guest_cli.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_vm_guest_text_pilot.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_vm_guest_workload.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_vm_job.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_vm_linux.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_vm_macos.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_vm_macos_activate.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_vm_macos_gui.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_vm_macos_product.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_vm_pg_lab.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_vm_product.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_vm_windows.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_vm_windows_activate.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_vm_windows_group.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_vm_windows_group_fixtures/index.html",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_vm_windows_group_fixtures/main.js",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_vm_windows_group_fixtures/package.json",
+      "category": "package_manifests",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_vm_windows_group_fixtures/preload.js",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_vm_windows_group_fixtures/run-gui-case.ps1",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_vm_windows_login.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_vm_windows_product.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_windows_lab_token_launcher.cs",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_worker_fallback.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_worker_fallback_dispatch.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_worker_mcp_probe.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/devroom_worker_tools.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/export_handover.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "scripts/launch_boss.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "templates/WORKER_PROMPT.md",
+      "category": "source_templates",
+      "required": true
+    },
+    {
+      "path": "templates/result.json",
+      "category": "source_templates",
+      "required": true
+    },
+    {
+      "path": "templates/roles.json",
+      "category": "source_templates",
+      "required": true
+    },
+    {
+      "path": "templates/session-group.json",
+      "category": "source_templates",
+      "required": true
+    },
+    {
+      "path": "templates/task.json",
+      "category": "source_templates",
+      "required": true
+    },
+    {
+      "path": "tests/test_build_profile.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_checkpoint.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_devroom.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_devroom_audit_evidence.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_devroom_background_terminal.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_devroom_cua.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_devroom_guest_dispatch.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_devroom_lab_handoff.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_devroom_lean_api.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_devroom_native_codex.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_devroom_native_lab_preflight.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_devroom_native_presence.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_devroom_native_wake.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_devroom_process_identity.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_devroom_session_plan.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_devroom_solo_admission.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_devroom_solo_telegram.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_devroom_tmux.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_devroom_vm_guest_cli.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_devroom_vm_guest_workload.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_devroom_vm_job.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_devroom_vm_macos_job.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_devroom_vm_pg_lab.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_devroom_vm_product.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_event_wait.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_exact_mobile_lab.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_export_handover.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_file_collection_gateway.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_files_ready_event.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_guest_activation_followup.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_login_worker.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_macos_product_route.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_multiboss_telegram.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_native_execution.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_native_ios_scope.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_notification_recovery.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_resource_dashboard.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_resource_fair_allocation.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_resource_lease_authority.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_resource_lifecycle.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_resource_scheduler.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_room_admission.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_room_controller.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_room_credentials.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_room_lab.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_room_lifecycle.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_room_v4.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_telegram_artifacts.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_telegram_collections.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_telegram_gateway.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_telegram_supervisor.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_windows_product_transport.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_worker_fallback_dispatch.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_worker_fallback_policy.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_worker_mcp_probe.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_worker_result_paths.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_worker_tools.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_worker_utf8_tmux.py",
+      "category": "build_protocol",
+      "required": true
+    },
+    {
+      "path": "tests/test_xcode_selection.py",
+      "category": "build_protocol",
+      "required": true
+    }
+  ],
+  "room_logs": []
+}

@@ -1,0 +1,9 @@
+# Cấu hình tối thiểu cho home BOSS riêng. Chỉ bật MCP/skill đã kiểm kê.
+# Không pin tên model chưa xác minh quyền truy cập. Chọn model có sẵn qua ChatGPT.
+model_provider = "openai"
+forced_login_method = "chatgpt"
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+
+[sandbox_workspace_write]
+network_access = true

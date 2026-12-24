@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "enabled": false,
+  "project_ids": [],
+  "verified_account_models": [],
+  "include_registered_projects": false,
+  "excluded_project_ids": []
+}

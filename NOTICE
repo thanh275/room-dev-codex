@@ -1,0 +1,16 @@
+Room Dev Codex
+Copyright 2026 Nguyen Phuoc Thanh
+
+Original project code is licensed under Apache License 2.0.
+Python packages are installed separately. websockets uses the BSD 3-Clause
+License. Tomli-W uses the MIT License. These packages retain their own terms.
+
+Codex, Xcode, Visual Studio Code, DeepSeek, Telegram, tmux, UTM and other
+external tools and services belong to their respective owners. The references
+and example configuration do not imply endorsement. No provider prompt pack,
+tool binary, private application archive or lab image is distributed here.
+
+Mã gốc của dự án dùng Giấy phép Apache 2.0. Các thư viện Python được cài
+riêng và giữ giấy phép của từng thư viện. Tên công cụ và dịch vụ thuộc các
+chủ sở hữu tương ứng. Kho không phân phối bộ prompt của nhà cung cấp,
+tệp thực thi công cụ, ứng dụng riêng hoặc ảnh máy ảo.

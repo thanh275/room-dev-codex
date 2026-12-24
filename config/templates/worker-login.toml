@@ -1,0 +1,14 @@
+# TEMPLATE — Login Worker dùng home riêng config/codex/fallback-login.
+# BOSS thực hiện đăng nhập ChatGPT trong đúng home này; Worker không đọc auth.
+model_provider = "openai"
+forced_login_method = "chatgpt"
+cli_auth_credentials_store = "file"
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+
+[sandbox_workspace_write]
+network_access = true
+
+# Không pin model trừ khi BOSS đã xác minh model đó cho account.
+# Không thêm model_providers DeepSeek, env_key hoặc API credential.
+# Chỉ thêm MCP/skill được inventory và task packet cho phép.

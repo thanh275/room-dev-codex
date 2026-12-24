@@ -1,0 +1,343 @@
+{
+  "fixture_root": "/opt/room-dev-codex/fixtures/landscape/Build/Products",
+  "fixture_bundle_id": "com.phongdevcodex.finaliosxctestfixture.landscape",
+  "runner_bundle_id": "com.phongdevcodex.finaliosxctestfixture.landscape.uitests.xctrunner",
+  "files": [
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixture.app/DevRoomXCTestFixture",
+      "bytes": 73128,
+      "sha256": "a44e99e9aacd2d8cd7e513743fb7d3d31e3d3cbbe539571bc8422f3186d536fd",
+      "mode": "0o755"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixture.app/DevRoomXCTestFixture.debug.dylib",
+      "bytes": 389744,
+      "sha256": "1f9e1f4a3b6ce76fe1aa189c19116e30cb236262464abf71ee28954706403186",
+      "mode": "0o755"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixture.app/Info.plist",
+      "bytes": 1208,
+      "sha256": "1049df19bd93a01416fd72c216598b386bfa0af6db5b118600098177cfef4acd",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixture.app/PkgInfo",
+      "bytes": 8,
+      "sha256": "82502191c9484b04d685374f9879a0066069c49b8acae7a04b01d38d07e8eca0",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixture.app/__preview.dylib",
+      "bytes": 33152,
+      "sha256": "a6317ac6209356d4d12b7086b3eb7983f8e40ef651ddb7f72c429368f9fb54cf",
+      "mode": "0o755"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixture.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo",
+      "bytes": 2708,
+      "sha256": "02dfb3c710ebd43c99c7ad3197345a06590ae1b173911d5001773b56dfca8c8e",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixture.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo",
+      "bytes": 2708,
+      "sha256": "1ed00a869af2d8e512d9e4d5a2ea38194401878db4eea8dd1c2ff07ffff055ce",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixture.swiftmodule/arm64-apple-ios-simulator.abi.json",
+      "bytes": 149,
+      "sha256": "4277ac6b49f8511196028a5ac20f5b1b1dfa754c24615d34068089f0b1739728",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixture.swiftmodule/arm64-apple-ios-simulator.swiftdoc",
+      "bytes": 432,
+      "sha256": "9322910740cde0df048fedea15eaebb8d74032d7ec07e197e834509ac8346856",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixture.swiftmodule/arm64-apple-ios-simulator.swiftmodule",
+      "bytes": 72444,
+      "sha256": "a8b36a4ddcde29165d54eeedbe0be818f164eb09a502a7a9ac67aa145d71790f",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixture.swiftmodule/x86_64-apple-ios-simulator.abi.json",
+      "bytes": 149,
+      "sha256": "4277ac6b49f8511196028a5ac20f5b1b1dfa754c24615d34068089f0b1739728",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixture.swiftmodule/x86_64-apple-ios-simulator.swiftdoc",
+      "bytes": 432,
+      "sha256": "6893d439c9fc28bbe92074dc28f89f0d9f48fa19cf40b81959af6614e783a470",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixture.swiftmodule/x86_64-apple-ios-simulator.swiftmodule",
+      "bytes": 72448,
+      "sha256": "c228b4ef20666b2df22cb46d2fceb6260fcc78dfc4028a5f12c5a49c9fe82924",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/DevRoomXCTestFixtureUITests-Runner",
+      "bytes": 179152,
+      "sha256": "0b2b1d93c8be1d082aaa2339d0f6f2e39784512a88fad696db667b4a7ab680e9",
+      "mode": "0o755"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/Testing.framework/Info.plist",
+      "bytes": 907,
+      "sha256": "bbcbea48c0dbd6882bcb7fb2301590da876c2e4a38af45f2f180576257ff1d4b",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/Testing.framework/Testing",
+      "bytes": 6920688,
+      "sha256": "1986afd2209b8bb14a58207eed68baf267f77e4c7737db20bea81ef58076187e",
+      "mode": "0o755"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/Testing.framework/_CodeSignature/CodeResources",
+      "bytes": 4470,
+      "sha256": "d4ea19a6205a1aa25fe00e49abf0cb86dfae23aed5a6cad58faf3a4bd21fbfbf",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/Testing.framework/version.plist",
+      "bytes": 516,
+      "sha256": "223a7e8eb1e41954e172a3fa1d67f2599f17e9e7aa7ebe6165469b21b17c9468",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/XCTAutomationSupport.framework/Info.plist",
+      "bytes": 956,
+      "sha256": "5a4175b7974d1727ba93ff93c74c2390949150ad1e96091f270454eb8346e79b",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/XCTAutomationSupport.framework/XCTAutomationSupport",
+      "bytes": 1553216,
+      "sha256": "dba609c844eaafabfd1448f019f9c4781dd0ae1c7b0a9c9b80ea13342468dbda",
+      "mode": "0o755"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/XCTAutomationSupport.framework/_CodeSignature/CodeResources",
+      "bytes": 2018,
+      "sha256": "698deeaefd9347e7585203a292ce3ff315a04b484247bee93e97cb86318c84b3",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/XCTAutomationSupport.framework/version.plist",
+      "bytes": 518,
+      "sha256": "610df6a865b3c4c8c7e86c4b30c672a5edf7f956ae2605502afdb819518bea78",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/XCTest.framework/Info.plist",
+      "bytes": 878,
+      "sha256": "909d0355c12c582734fd68afa4fe6c897ab55907364e6b618e7c083e2f03d758",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/XCTest.framework/XCTest",
+      "bytes": 208400,
+      "sha256": "9704e507fe542166b80f96178194ec456180a6498af50858990d32671d05b349",
+      "mode": "0o755"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/XCTest.framework/_CodeSignature/CodeResources",
+      "bytes": 17362,
+      "sha256": "026b86d77c4f67c0c0c9b6dc0d5dc36c12fc487ad8e975262a9e132edff52b5a",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/XCTest.framework/version.plist",
+      "bytes": 518,
+      "sha256": "610df6a865b3c4c8c7e86c4b30c672a5edf7f956ae2605502afdb819518bea78",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/XCTestCore.framework/Info.plist",
+      "bytes": 886,
+      "sha256": "2f0d9073b2ed1feb101463b96c31c62efcc745438d19769b964d8c1fd09f8143",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/XCTestCore.framework/XCTestCore",
+      "bytes": 4089904,
+      "sha256": "193ecdbb651f484a6e14f5d4dba4ef6de4b5e3aa46e53fa97bb6f1806bef71f3",
+      "mode": "0o755"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/XCTestCore.framework/_CodeSignature/CodeResources",
+      "bytes": 2018,
+      "sha256": "a4e4cb1b450b595cd79991e6a5bc1a00bedad7ef6b6f2cb402b562c45aee3ec4",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/XCTestCore.framework/version.plist",
+      "bytes": 518,
+      "sha256": "610df6a865b3c4c8c7e86c4b30c672a5edf7f956ae2605502afdb819518bea78",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/XCTestSupport.framework/Info.plist",
+      "bytes": 892,
+      "sha256": "b1e2907db77398ee443b5f99aae969be48e8f0627ff219cb164d9286d7145de8",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/XCTestSupport.framework/XCTestSupport",
+      "bytes": 224912,
+      "sha256": "f48a2fc67431dd73c9238768ec6635ea8d311098aea8c7b2021920e34c4f5dc4",
+      "mode": "0o755"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/XCTestSupport.framework/_CodeSignature/CodeResources",
+      "bytes": 2018,
+      "sha256": "493bfa3cbc1033bef7ab5021c6c6423a3ed8bbd86b1fa7c294524777dee105b1",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/XCTestSupport.framework/version.plist",
+      "bytes": 518,
+      "sha256": "610df6a865b3c4c8c7e86c4b30c672a5edf7f956ae2605502afdb819518bea78",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/XCUIAutomation.framework/Info.plist",
+      "bytes": 894,
+      "sha256": "c8165e0af2a549416efc6dbe5d4bf3d8d306c42cb68d963c3f0b6d8f34457533",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/XCUIAutomation.framework/XCUIAutomation",
+      "bytes": 3643712,
+      "sha256": "94e82a956c1d5bdd596b020bd517e793a7534da3efe6468233909ae7a2629ff3",
+      "mode": "0o755"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/XCUIAutomation.framework/_CodeSignature/CodeResources",
+      "bytes": 9338,
+      "sha256": "04ef214a7112d65469abb1c4fca5e5222b7d7f84a1906bd107d780ceed580da2",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/XCUIAutomation.framework/version.plist",
+      "bytes": 518,
+      "sha256": "610df6a865b3c4c8c7e86c4b30c672a5edf7f956ae2605502afdb819518bea78",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/XCUnit.framework/Info.plist",
+      "bytes": 878,
+      "sha256": "a05755dfb1b3c5fabe06e52ca0a5aafc57919ebcabf0bb10740bc04790ef5bb3",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/XCUnit.framework/XCUnit",
+      "bytes": 100640,
+      "sha256": "4d8ff95683584aeaa4d4e4c5699d4f9cc651ca8ac3cd0b9294a960eeccf2b803",
+      "mode": "0o755"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/XCUnit.framework/_CodeSignature/CodeResources",
+      "bytes": 2018,
+      "sha256": "a6c97eddc25aff25229771a51202ff4ddc11234de78af235bd7661493ef4f3dc",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/XCUnit.framework/version.plist",
+      "bytes": 518,
+      "sha256": "610df6a865b3c4c8c7e86c4b30c672a5edf7f956ae2605502afdb819518bea78",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Frameworks/libXCTestSwiftSupport.dylib",
+      "bytes": 2052560,
+      "sha256": "547be7a8f425563f4ee23f9af749884abcbce56eb3b42714b69929d716e8a533",
+      "mode": "0o755"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/Info.plist",
+      "bytes": 8396,
+      "sha256": "acd08d6da7bca16a94eac1f9e7ede5ec4fdacec84f85216e706ffbcc3fa2eda3",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/PkgInfo",
+      "bytes": 8,
+      "sha256": "82502191c9484b04d685374f9879a0066069c49b8acae7a04b01d38d07e8eca0",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/PlugIns/DevRoomXCTestFixtureUITests.xctest/DevRoomXCTestFixtureUITests",
+      "bytes": 320152,
+      "sha256": "f44c95ad5c30de1e2cf283b2f99d1d62eaea700fa3a83609658057022a22c435",
+      "mode": "0o755"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests-Runner.app/PlugIns/DevRoomXCTestFixtureUITests.xctest/Info.plist",
+      "bytes": 817,
+      "sha256": "de6c24406cf4817013f02b88dd18c3abb8cb45deb338a46d70b551818e560a7c",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo",
+      "bytes": 1756,
+      "sha256": "9421e59f75d660416c7aff864ef9b516372597a9c0b5743c6b665001aca998ae",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo",
+      "bytes": 1756,
+      "sha256": "31fc8f9a7c188a9d816b4518de9377d72b8a2d5d1d66c02a715fdc002c9feaf9",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests.swiftmodule/arm64-apple-ios-simulator.abi.json",
+      "bytes": 149,
+      "sha256": "4277ac6b49f8511196028a5ac20f5b1b1dfa754c24615d34068089f0b1739728",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests.swiftmodule/arm64-apple-ios-simulator.swiftdoc",
+      "bytes": 440,
+      "sha256": "7e14d15e74a2531bef010716a4e51c1a42b8bc3514d0f72a06e897914f0a2073",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests.swiftmodule/arm64-apple-ios-simulator.swiftmodule",
+      "bytes": 41320,
+      "sha256": "460637cdeb6a02261ad2db911ac9f114f4724f6e1656c200d4cc9e4fb662e38f",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests.swiftmodule/x86_64-apple-ios-simulator.abi.json",
+      "bytes": 149,
+      "sha256": "4277ac6b49f8511196028a5ac20f5b1b1dfa754c24615d34068089f0b1739728",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests.swiftmodule/x86_64-apple-ios-simulator.swiftdoc",
+      "bytes": 440,
+      "sha256": "f4eb3fd3027cc74ebcc7519d007bc493dc73ea9632a36f8b2b228992243bc82f",
+      "mode": "0o644"
+    },
+    {
+      "path": "Debug-iphonesimulator/DevRoomXCTestFixtureUITests.swiftmodule/x86_64-apple-ios-simulator.swiftmodule",
+      "bytes": 41324,
+      "sha256": "1ab8a755f489d1cf61ccd35208e9b72b2e6a6008976a5e337983eee1a0f5b14b",
+      "mode": "0o644"
+    },
+    {
+      "path": "DevRoomXCTestFixture_FixturePlan_iphonesimulator26.5-arm64-x86_64.xctestrun",
+      "bytes": 7625,
+      "sha256": "ec7d0a9dff13a50782938b66ed95d146f5033292c067d469d56497a021b6e30d",
+      "mode": "0o644"
+    }
+  ]
+}

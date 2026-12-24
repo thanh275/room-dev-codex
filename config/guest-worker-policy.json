@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "enabled": false,
+  "capability_registry": "config/guest-worker-capabilities.json"
+}

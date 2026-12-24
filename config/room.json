@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "name": "ROOM_DEV_CODEX",
+  "boss": {
+    "provider": "openai",
+    "auth": "chatgpt",
+    "preferred_surface": "vscode",
+    "codex_home": "config/codex/boss",
+    "progress_messages": true
+  },
+  "workers": {
+    "runtime": "native_codex_cli",
+    "provider": "deepseek",
+    "wire_api": "responses",
+    "base_url": "https://api.deepseek.com/",
+    "codex_home_pattern": "config/codex/workers/{worker_id}",
+    "visible_tui_required": true,
+    "close_windows_automatically": false,
+    "model_catalog": "config/model-catalog/deepseek.json",
+    "credentials_file": "key.txt",
+    "credential_helper": "scripts/deepseek_credential.py",
+    "default_credential_slot": 1,
+    "max_parallel": null,
+    "parallelism_policy": "Independent tasks share capacity according to the admission policy.",
+    "v3": {
+      "schema_version": 1,
+      "mode": "admission",
+      "legacy_event_wait": {
+        "enabled": false,
+        "task_ids": []
+      }
+    }
+  },
+  "reporting": {
+    "include_token_cost_report": false,
+    "worker_result": "templates/result.json",
+    "tool_catalog": "docs/QUICKSTART.md",
+    "machine_tool_catalog": "config/tools.json"
+  },
+  "scope": {
+    "new_room_only": true,
+    "old_room_changes": false,
+    "product_takeover": false,
+    "live_deepseek_for_room_build": false,
+    "install_missing_tools_locally": false
+  },
+  "terminal": {
+    "macos_app": "Terminal",
+    "mode": "interactive_codex_tui",
+    "allow_headless_substitute": false
+  },
+  "scheduler": {
+    "enabled": true,
+    "resource_check_seconds": 2,
+    "fair_wait_seconds": 30,
+    "resource_policy": {
+      "version": 4,
+      "mode_control": {
+        "default": "MULTI_BOSS",
+        "solo_allocation": "single-active-boss-with-shared-capacity",
+        "durability": "admission-store"
+      },
+      "allocation": "demand-aware-max-min",
+      "continuation_tasks": {},
+      "measurement_max_age_seconds": 15,
+      "build_profiles": {
+        "default": "AUTO",
+        "large_cpp_preference": "PERFORMANCE",
+        "guest_reserve_mib": 4096,
+        "compiler_min_budget_mib": 1536,
+        "compiler_safety_factor": 1.35,
+        "link_budget_mib": 6144,
+        "profiles": {
+          "BALANCED": {
+            "cpu_fraction": 0.65,
+            "link_jobs": 1
+          },
+          "PERFORMANCE": {
+            "cpu_fraction": 0.9,
+            "link_jobs": 1
+          },
+          "MAXIMUM": {
+            "cpu_fraction": 1.0,
+            "link_jobs": 2
+          }
+        }
+      },
+      "owner_reserve": {
+        "cpu": 2,
+        "memory_mb": 8192,
+        "disk_mb": 20480
+      },
+      "admission_only": true,
+      "capacity_claims": "reservation budgets are commitments; only measured counters prove actual host use"
+    },
+    "resource_modes": {
+      "SHARED": [
+        "Docker engine",
+        "native host",
+        "read-only services"
+      ],
+      "EXCLUSIVE": [
+        "engine maintenance",
+        "VM",
+        "AVD",
+        "simulator UDID",
+        "host port",
+        "fixed container, Compose, network, volume, database or image name",
+        "write/output scope"
+      ],
+      "CAPACITY_BASED": [
+        "CPU",
+        "RAM",
+        "disk",
+        "API key concurrency"
+      ]
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "task_id": "TASK-EXAMPLE-001",
+  "attempt": 1,
+  "project_id": "PROJECT-EXAMPLE",
+  "project_checkpoint": "__ABS_PROJECT_CHECKPOINT__",
+  "role": "builder",
+  "objective": "Replace this example with one concrete, verifiable project task",
+  "cwd": "__ABS_WORKTREE__",
+  "worktree": "__ABS_WORKTREE__",
+  "baseline_commit": "__GIT_BASELINE_COMMIT_OR_NON_GIT_BASELINE__",
+  "provider": "deepseek",
+  "guest_worker": null,
+  "vm_job": null,
+  "read_paths": [
+    "__REL_INPUT_FILE__"
+  ],
+  "write_paths": [
+    "__REL_OUTPUT_FILE__"
+  ],
+  "cleanup": [],
+  "shared_resources": [],
+  "resource_claims": {},
+  "resource_requirements": {
+    "cpu": 1,
+    "memory_mb": 4096,
+    "disk_mb": 2048,
+    "max_memory_pressure": 0.85
+  },
+  "continuation": null,
+  "session_group": null,
+  "lab": {
+    "platform": "__PLATFORM__",
+    "arch": "__ARCH__",
+    "capabilities": [
+      "build",
+      "test"
+    ],
+    "verified_only": true,
+    "runner": {
+      "id": "__RUNNER_ID__"
+    }
+  },
+  "do_not_read": [
+    "key.txt",
+    "**/auth.json",
+    "credentials",
+    "raw session logs",
+    "private prod project"
+  ],
+  "dependencies": [],
+  "tools": {
+    "cli": [
+      {
+        "id": "__VERIFIED_CLI_ID__",
+        "purpose": "Specific reason for this task"
+      }
+    ],
+    "mcp": [],
+    "skills": [],
+    "not_needed_reason": "Fill only when no MCP or skill is necessary. Do not fabricate tool IDs"
+  },
+  "acceptance": [
+    {
+      "id": "CHECK-1",
+      "requirement": "A concrete expected behavior",
+      "command_argv": [
+        "python3",
+        "-m",
+        "unittest",
+        "__ACTUAL_TEST__"
+      ],
+      "cwd": "__ABS_WORKTREE__"
+    }
+  ],
+  "worker": {
+    "model": "deepseek-flash",
+    "credential_slot": 1,
+    "credential_key_id": null
+  },
+  "result_path": "__ABS_ROOT__/tasks/TASK-EXAMPLE-001/result.json",
+  "report_limit": "Write short UTF-8 result text and preserve the original Unicode. Store detailed logs in evidence files",
+  "next_action": "Write an atomic Worker result and finish the turn. BOSS decides acceptance. For Guest workloads BOSS checks the active Guest registry and pins the recipe, oracle and attempt output scope before dispatch. Declare minimum CPU/RAM/SSD and exact shared or exclusive claims only when the task requires them. Give proof for owned job cleanup and return through Scheduler.",
+  "output_dirs": [
+    "__ABS_ROOT__/tasks/TASK-EXAMPLE-001"
+  ]
+}

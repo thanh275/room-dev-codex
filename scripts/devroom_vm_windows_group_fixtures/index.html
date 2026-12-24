@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PDX Windows Group Electron Fixture</title>
+    <style>
+      body { font-family: sans-serif; margin: 2rem; color: #17202a; }
+      button { font-size: 1.1rem; padding: 0.75rem 1rem; }
+      #fixture-state { font-weight: 700; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Windows Session 1 GUI fixture</h1>
+      <p>Initial state: <span id="fixture-state">READY</span></p>
+      <button id="fixture-action" aria-label="Run Windows group fixture">
+        Run fixture
+      </button>
+    </main>
+    <script>
+      const button = document.getElementById("fixture-action");
+      const state = document.getElementById("fixture-state");
+      button.addEventListener("click", async () => {
+        button.disabled = true;
+        state.textContent = "PASS";
+        await window.pdxFixture.complete({ state: "PASS", action: "fixture-action" });
+      });
+    </script>
+  </body>
+</html>

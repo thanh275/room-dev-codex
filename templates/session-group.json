@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "kind": "devroom-session-group",
+  "project_id": "project-example",
+  "group_id": "session-example",
+  "revision": 1,
+  "artifact": {"revision": "pin-revision-here", "sha256": "pin-artifact-sha256-when-applicable"},
+  "environment": {
+    "id": "host-verifier",
+    "platform": "host",
+    "arch": "host-native",
+    "identity": "deterministic-fixture"
+  },
+  "admission": {
+    "parent_task_id": "TASK-EXAMPLE-001",
+    "lease_id": null,
+    "lease_source": "AdmissionStore",
+    "independent_groups_concurrent": true,
+    "writers": {
+      "isolation": "task-scoped",
+      "parallel_writers": false
+    },
+    "provider_handoff": {
+      "mode": "worker-fallback",
+      "checkpoint_required": true
+    },
+    "login": {
+      "independent": true,
+      "tied_to_parent_lease": false
+    }
+  },
+  "resources": {
+    "cpu": 2,
+    "memory_mb": 2048,
+    "disk_mb": 512
+  },
+  "setup": {
+    "run_once": true,
+    "preflight": [
+      "verify plan and checkpoint identity",
+      "prepare task-scoped fixture directory"
+    ],
+    "login": {
+      "required": true,
+      "run_once": true
+    }
+  },
+  "output_root": "/absolute/project/tasks/TASK-EXAMPLE-001/evidence",
+  "continuation": {
+    "mode": "resume-checkpoint",
+    "on_failure": "continue_independent",
+    "max_retries": 1,
+    "rerun_completed": false,
+    "preserve_checkpoint": true
+  },
+  "release": {
+    "criteria": [
+      "no ready case remains",
+      "all case evidence is flushed",
+      "task-scoped scratch is cleaned or explicitly absent"
+    ],
+    "preserve_evidence": true,
+    "release_once": true
+  },
+  "fairness": {
+    "yield_supported": true,
+    "checkpoint_required": true
+  },
+  "capabilities": {
+    "executes": false,
+    "reserves_resources": false
+  },
+  "cases": [
+    {
+      "case_id": "S01",
+      "depends_on": [],
+      "oracle": "one group owns one setup and login",
+      "writer_id": "writer-s01-s05",
+      "gui": false,
+      "actor": {
+        "provider": "deepseek",
+        "worker_id": "deepseek-primary"
+      },
+      "required_state": "clean",
+      "destructive": false,
+      "isolated": true,
+      "output_dir": "S01",
+      "continuation": {
+        "preserve_state": true,
+        "on_failure": "continue_independent"
+      }
+    },
+    {
+      "case_id": "S02",
+      "depends_on": [
+        "S01"
+      ],
+      "oracle": "independent failures continue and dependents block",
+      "writer_id": "writer-s01-s05",
+      "gui": false,
+      "actor": {
+        "provider": "deepseek",
+        "worker_id": "deepseek-primary"
+      },
+      "required_state": "shared",
+      "destructive": false,
+      "isolated": false,
+      "output_dir": "S02",
+      "continuation": {
+        "preserve_state": true,
+        "on_failure": "continue_independent"
+      }
+    },
+    {
+      "case_id": "S03",
+      "depends_on": [
+        "S01"
+      ],
+      "oracle": "Login handoff preserves checkpoint and writer isolation",
+      "writer_id": "writer-s03",
+      "gui": false,
+      "actor": {
+        "provider": "login",
+        "worker_id": "chatgpt-login"
+      },
+      "required_state": "shared",
+      "destructive": false,
+      "isolated": false,
+      "output_dir": "S03",
+      "continuation": {
+        "preserve_state": true,
+        "on_failure": "continue_independent"
+      }
+    },
+    {
+      "case_id": "S04",
+      "depends_on": [
+        "S02"
+      ],
+      "oracle": "fairness yield saves progress and releases resources",
+      "writer_id": "writer-s01-s05",
+      "gui": false,
+      "actor": {
+        "provider": "deepseek",
+        "worker_id": "deepseek-primary"
+      },
+      "required_state": "shared",
+      "destructive": false,
+      "isolated": false,
+      "output_dir": "S04",
+      "continuation": {
+        "preserve_state": true,
+        "on_failure": "continue_independent"
+      }
+    },
+    {
+      "case_id": "S05",
+      "depends_on": [
+        "S01"
+      ],
+      "oracle": "independent groups resume without sharing a lease",
+      "writer_id": "writer-s01-s05",
+      "gui": false,
+      "actor": {
+        "provider": "deepseek",
+        "worker_id": "deepseek-primary"
+      },
+      "required_state": "shared",
+      "destructive": false,
+      "isolated": false,
+      "output_dir": "S05",
+      "continuation": {
+        "preserve_state": true,
+        "on_failure": "continue_independent"
+      }
+    },
+    {
+      "case_id": "S06",
+      "depends_on": [
+        "S01"
+      ],
+      "oracle": "clean-state verifier case runs last and does not repeat setup",
+      "writer_id": "writer-s01-s05",
+      "gui": false,
+      "actor": {
+        "provider": "deepseek",
+        "worker_id": "deepseek-primary"
+      },
+      "required_state": "clean",
+      "destructive": true,
+      "isolated": false,
+      "output_dir": "S06",
+      "continuation": {
+        "preserve_state": true,
+        "on_failure": "continue_independent"
+      }
+    }
+  ]
+}

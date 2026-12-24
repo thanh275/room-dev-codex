@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "skill.agents.build-test-fix",
+      "name": "build-test-fix",
+      "type": "skill",
+      "invocation": null
+    },
+    {
+      "id": "skill.agents.scoped-context",
+      "name": "scoped-context",
+      "type": "skill",
+      "invocation": null
+    }
+  ]
+}

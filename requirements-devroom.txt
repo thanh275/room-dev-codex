@@ -1,0 +1,2 @@
+websockets==17.4
+tomli-w==1.2.0

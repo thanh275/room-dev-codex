@@ -1,0 +1,26 @@
+# TEMPLATE — render các giá trị __...__ thành đường dẫn tuyệt đối hợp lệ trước khi dùng.
+# File hiệu lực: config/codex/workers/<worker-id>/config.toml.
+model = "deepseek-flash"
+model_provider = "deepseek"
+forced_login_method = "api"
+model_reasoning_effort = "high"
+model_catalog_json = "__ABS_MODEL_CATALOG__"
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+
+[sandbox_workspace_write]
+network_access = true
+
+[model_providers.deepseek]
+name = "DeepSeek"
+base_url = "https://api.deepseek.com/"
+wire_api = "responses"
+
+[model_providers.deepseek.auth]
+command = "__ABS_PYTHON3__"
+args = ["__ABS_ROOT__/scripts/deepseek_credential.py", "--slot", "1"]
+timeout_ms = 5000
+refresh_interval_ms = 0
+
+# Không đồng thời thêm env_key, experimental_bearer_token hoặc requires_openai_auth.
+# Chỉ thêm MCP/skill được chọn từ inventory. Không copy raw global config.

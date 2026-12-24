@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "enabled": false,
+  "default_transport": "terminal",
+  "project_allowlist": []
+}

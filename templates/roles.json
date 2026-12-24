@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "roles": [
+    {
+      "id": "builder",
+      "purpose": "Implement room helpers and small runtime components",
+      "model_preference": "deepseek-flash"
+    },
+    {
+      "id": "backend",
+      "purpose": "Implement backend tasks in registered projects",
+      "model_preference": "deepseek-flash"
+    },
+    {
+      "id": "frontend",
+      "purpose": "Implement UI tasks in registered projects",
+      "model_preference": "deepseek-flash"
+    },
+    {
+      "id": "qa",
+      "purpose": "Run independent relevant tests and diagnose failures",
+      "model_preference": "deepseek-flash"
+    },
+    {
+      "id": "reviewer",
+      "purpose": "Review changes and evidence independently",
+      "model_preference": "deepseek-v4-pro"
+    }
+  ],
+  "notes": [
+    "Roles are on-demand task assignments, not permanently running processes.",
+    "Verify current model availability/catalog; do not infer quality from role name.",
+    "BOSS binds exact discovered MCP/skill IDs in each task."
+  ]
+}
