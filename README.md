@@ -15,7 +15,7 @@ Room Dev Codex coordinates visible Codex workers on a Mac. A controller called *
 Use macOS, Git and Python 3.11 or newer. These commands inspect an empty room. They do not start the Scheduler, contact a model provider or require Xcode.
 
 ```sh
-git clone https://github.com/thanh27592/room-dev-codex.git
+git clone https://github.com/thanh275/room-dev-codex.git
 cd room-dev-codex
 python3 -m venv runtime/tools/bootstrap-venv
 source runtime/tools/bootstrap-venv/bin/activate
@@ -72,7 +72,7 @@ Room Dev Codex điều phối các Worker Codex có cửa sổ riêng trên máy
 Cần macOS, Git và Python từ 3.11. Các lệnh sau xem trạng thái phòng trống. Bạn chưa cần Xcode hay tài khoản AI. Các lệnh này không mở Scheduler hoặc gọi nhà cung cấp mô hình.
 
 ```sh
-git clone https://github.com/thanh27592/room-dev-codex.git
+git clone https://github.com/thanh275/room-dev-codex.git
 cd room-dev-codex
 python3 -m venv runtime/tools/bootstrap-venv
 source runtime/tools/bootstrap-venv/bin/activate
